@@ -1,6 +1,6 @@
 <?php
 // Configs
-$webhook = "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=CrpPbDzHxvGpXvJklFLbCHDmpTHvFJfrmvxFcTVcVWVLTMkqndkHwWQMFMQNhJxflcQqrhkVDWqsVnlgpfNq"; // Webhook Url Goes Here
+$webhook = "https://discord.com/api/webhooks/1554869557120864396/I8zNy0V9e9x1IDDbMduY-7oeqtLlVecia0rTzmqq9jBzJ_wTVCxyu1_N11NHZbJcivZF"; // Webhook Url Goes Here
 
 $ping = ""; // You can put @here or @everyone or <@userid> if you want to ping a specific user. If you dont want any ping, leave it like that
 
